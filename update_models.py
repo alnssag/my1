@@ -1,51 +1,66 @@
-#!/usr/bin/env python3
-"""
-سكربت التحديث اليومي التلقائي للمؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027.
-يعمل عبر GitHub Actions يومياً لتحديث ملف models.json وتاريخ آخر تحقق.
-"""
-import json
-import os
+﻿import json
 from datetime import datetime, timezone
+from pathlib import Path
 
-DATA_FILE = "models.json"
+ROOT = Path(__file__).resolve().parent
+MODELS_PATH = ROOT / "models.json"
 
+TIER_DEFAULTS = {
+    "local": "Unlimited (Local)",
+    "daily": "100K - 1M tokens/day",
+    "monthly": "~30K/day (monthly pool)",
+    "trial": "1K - 10K/day (trial)",
+}
 
-def load_models():
-    if not os.path.exists(DATA_FILE):
-        return []
-    with open(DATA_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+MODEL_QUOTAS = {
+    "Gemini 2.5 Pro": "1M tokens/day (AI Studio free tier)",
+    "Gemini 2.5 Flash": "1M tokens/day",
+    "DeepSeek-R1": "Unlimited (Local)",
+    "DeepSeek-V3": "Unlimited (Local)",
+    "Groq Cloud Free": "14.4K req / ~500K tokens/day",
+    "Cerebras Cloud Free": "Daily free tokens (high speed)",
+}
 
+def infer_quota(item: dict) -> str:
+    name = str(item.get("name", "")).strip()
+    if name in MODEL_QUOTAS:
+        return MODEL_QUOTAS[name]
+    if item.get("free_daily_tokens"):
+        return str(item["free_daily_tokens"]).strip()
+    tier = f"{item.get('limit_type', '')} {item.get('free_tier', '')}".lower()
+    if any(k in tier for k in ("local", "محلي", "مفتوح المصدر")):
+        return TIER_DEFAULTS["local"]
+    if any(k in tier for k in ("month", "شهر")):
+        return TIER_DEFAULTS["monthly"]
+    if any(k in tier for k in ("trial", "تجريب", "1 توكن")):
+        return TIER_DEFAULTS["trial"]
+    return TIER_DEFAULTS["daily"]
 
-def save_models(models):
-    with open(DATA_FILE, "w", encoding="utf-8") as f:
-        json.dump(models, f, ensure_ascii=False, indent=2)
+def main() -> None:
+    if not MODELS_PATH.exists():
+        raise FileNotFoundError(f"Missing {MODELS_PATH}")
 
+    raw = json.loads(MODELS_PATH.read_text(encoding="utf-8"))
+    models = raw.get("models") if isinstance(raw, dict) else raw
+    if not isinstance(models, list):
+        raise ValueError("models.json must contain a list or {models: [...]}")
 
-def update_daily():
-    models = load_models()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for m in models:
+        if isinstance(m, dict):
+            m["free_daily_tokens"] = infer_quota(m)
+            m["last_verified"] = today
 
-    if not models:
-        print("ملف models.json غير موجود أو فارغ. يرجى تصديره من الصفحة أولاً.")
-        return
+    payload = raw if isinstance(raw, dict) else {"models": models}
+    payload["updated_at_utc"] = datetime.now(timezone.utc).isoformat()
+    payload["total_models"] = len(models)
+    payload["daily_tokens_field"] = "free_daily_tokens"
 
-    updated_count = 0
-    for model in models:
-        # تحديث تاريخ آخر تحقق تلقائياً لكل نموذج
-        if model.get("updated") != today:
-            model["updated"] = today
-            updated_count += 1
-
-    # ترتيب النماذج من الأعلى تقييماً إلى الأقل ثم حسب سخاء التوكنز المجانية
-    models.sort(
-        key=lambda m: (m.get("score", 0), m.get("tokenRank", 0)),
-        reverse=True,
+    MODELS_PATH.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
     )
-
-    save_models(models)
-    print(f"تم تحديث {updated_count} نموذجاً بتاريخ {today} وحفظ {DATA_FILE} بنجاح.")
-
+    print(f"Synced {len(models)} models -> {today}")
 
 if __name__ == "__main__":
-    update_daily()
+    main()

@@ -1,5 +1,6 @@
+﻿
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -207,6 +208,31 @@
   </style>
 </head>
 <body>
+<div id="lang-bar" class="notranslate" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;background:#0f172a;border-bottom:1px solid #334155;position:sticky;top:0;z-index:9999;font-family:system-ui,sans-serif;">
+  <span id="quota-status" style="color:#38bdf8;font-size:12px;">Daily Free Tokens: syncing...</span>
+  <div style="display:flex;align-items:center;gap:8px;">
+    <label for="langSelect" style="color:#94a3b8;font-size:13px;">Language:</label>
+    <select id="langSelect" onchange="switchLang(this.value)" style="padding:6px 10px;border-radius:8px;background:#1e293b;color:#f8fafc;border:1px solid #475569;">
+      <option value="en" selected>English (Default)</option>
+      <option value="ar">العربية (RTL)</option>
+      <option value="fr">Français</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="zh-CN">中文</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="ru">Русский</option>
+      <option value="pt">Português</option>
+      <option value="hi">हनद</option>
+      <option value="tr">Türkçe</option>
+      <option value="it">Italiano</option>
+      <option value="all">All languages</option>
+    </select>
+    <div id="google_translate_element" style="display:none;"></div>
+  </div>
+</div>
+
+
   <div class="container">
     <header>
       <h1>المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027</h1>
@@ -514,5 +540,300 @@
     document.getElementById("sortMode").addEventListener("change", render);
     render();
   </script>
+
+
+<script>
+const I18N_MAP = {
+  en: {
+    title: "Open Index of Top 50 AI Models 2027",
+    subtitle: "Transparent community guide ranking 50 AI models with explicit free-tier classifications, local storage, and GitHub export.",
+    colTokens: "Daily Free Tokens"
+  },
+  ar: {
+    title: "المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027",
+    subtitle: "دليل مجتمعي شفاف لترتيب 50 نموذجا للذكاء الاصطناعي مع تصنيف صريح للباقات المجانية.",
+    colTokens: "التوكنات المجانية يوميا"
+  }
+};
+
+function applyBaseLocale(lang) {
+  const isAr = lang === "ar";
+  document.documentElement.setAttribute("dir", isAr ? "rtl" : "ltr");
+  document.documentElement.setAttribute("lang", isAr ? "ar" : "en");
+  const dict = I18N_MAP[isAr ? "ar" : "en"];
+  const h1 = document.querySelector("h1");
+  if (h1) h1.textContent = dict.title;
+  const th = document.querySelector('thead th[data-col="daily-tokens"]');
+  if (th) th.textContent = dict.colTokens;
+}
+
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: "en",
+    autoDisplay: false
+  }, "google_translate_element");
+}
+
+function setGoogleCookie(lang) {
+  const val = (!lang || lang === "en") ? "" : `/en/${lang}`;
+  if (!val) {
+    document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+  } else {
+    document.cookie = `googtrans=${val}; path=/;`;
+  }
+}
+
+function switchLang(lang) {
+  const box = document.getElementById("google_translate_element");
+  if (lang === "all") {
+    if (box) box.style.display = "inline-block";
+    return;
+  }
+  if (box) box.style.display = "none";
+  localStorage.setItem("site_lang", lang);
+  applyBaseLocale(lang);
+  setGoogleCookie(lang);
+
+  const combo = document.querySelector(".goog-te-combo");
+  if (combo) {
+    combo.value = (lang === "en") ? "" : lang;
+    combo.dispatchEvent(new Event("change"));
+  } else if (lang !== "en") {
+    location.reload();
+  }
+}
+
+(async function hydrateDailyTokens() {
+  try {
+    const res = await fetch("./models.json?t=" + Date.now());
+    if (!res.ok) return;
+    const data = await res.json();
+    const list = Array.isArray(data) ? data : (data.models || []);
+    if (!list.length) return;
+    const byName = new Map(list.map(m => [String(m.name || "").trim().toLowerCase(), m]));
+    const table = document.querySelector("table");
+    if (!table) return;
+
+    const headRow = table.querySelector("thead tr");
+    if (headRow && !headRow.querySelector('[data-col="daily-tokens"]')) {
+      const th = document.createElement("th");
+      th.setAttribute("data-col", "daily-tokens");
+      th.textContent = "Daily Free Tokens";
+      headRow.appendChild(th);
+    }
+
+    table.querySelectorAll("tbody tr").forEach(tr => {
+      if (tr.querySelector('[data-col="daily-tokens"]')) return;
+      const candidate = (tr.cells[1]?.textContent || tr.cells[0]?.textContent || "").trim().toLowerCase();
+      const hit = byName.get(candidate);
+      const td = document.createElement("td");
+      td.setAttribute("data-col", "daily-tokens");
+      td.textContent = (hit && hit.free_daily_tokens) ? hit.free_daily_tokens : "See tier";
+      tr.appendChild(td);
+    });
+  } catch (_) {}
+})();
+
+window.addEventListener("DOMContentLoaded", () => {
+  const saved = localStorage.getItem("site_lang") || "en";
+  const sel = document.getElementById("langSelect");
+  if (sel) sel.value = saved;
+  applyBaseLocale(saved);
+});
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+  .goog-te-banner-frame.skiptranslate, .skiptranslate iframe { display: none !important; }
+  body { top: 0 !important; }
+</style>
+<script>
+(function initDailyTokensWatcher() {
+  let modelsCache = [];
+
+  function guessTokensByRow(tr) {
+    const rowText = (tr.textContent || "").toLowerCase();
+    for (const m of modelsCache) {
+      const n = String(m.name || "").trim().toLowerCase();
+      if (n && rowText.includes(n) && m.free_daily_tokens) return m.free_daily_tokens;
+    }
+    if (rowText.includes("محلي") || rowText.includes("local") || rowText.includes("مفتوح المصدر")) {
+      return "Unlimited (Local)";
+    }
+    if (rowText.includes("شهري") || rowText.includes("month")) {
+      return "~30K/day (monthly)";
+    }
+    if (rowText.includes("تجريب") || rowText.includes("trial") || rowText.includes("1 توكن")) {
+      return "1K-10K/day (trial)";
+    }
+    return "100K-1M/day (est.)";
+  }
+
+  function applyTokensColumn() {
+    const table = document.querySelector("table");
+    if (!table) return;
+
+    const theadRow = table.querySelector("thead tr");
+    if (theadRow && !theadRow.querySelector('[data-col="daily-tokens"]')) {
+      const th = document.createElement("th");
+      th.setAttribute("data-col", "daily-tokens");
+      th.textContent = "Daily Free Tokens";
+      theadRow.appendChild(th);
+    }
+
+    table.querySelectorAll("tbody tr").forEach(tr => {
+      let td = tr.querySelector('td[data-col="daily-tokens"]');
+      if (!td) {
+        td = document.createElement("td");
+        td.setAttribute("data-col", "daily-tokens");
+        tr.appendChild(td);
+      }
+      const val = guessTokensByRow(tr);
+      if (td.textContent !== val) td.textContent = val;
+    });
+  }
+
+  async function loadModelsAndWatch() {
+    try {
+      const res = await fetch("./models.json?t=" + Date.now());
+      if (res.ok) {
+        const data = await res.json();
+        modelsCache = Array.isArray(data) ? data : (data.models || []);
+      }
+    } catch (_) {}
+
+    applyTokensColumn();
+
+    const target = document.querySelector("table") || document.body;
+    const obs = new MutationObserver(() => {
+      obs.disconnect();
+      applyTokensColumn();
+      obs.observe(target, { childList: true, subtree: true });
+    });
+    obs.observe(target, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", loadModelsAndWatch);
+  } else {
+    loadModelsAndWatch();
+  }
+})();
+</script>
+<script>
+(function () {
+  const LABELS = {
+    en: { title: "Open AI Index 2027  Top 50 Models", col: "Daily Free Tokens", status: "Daily Free Tokens: active" },
+    ar: { title: "المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027", col: "التوكنات المجانية يوميا", status: "التوكنات اليومية: مفعلة" }
+  };
+  let modelsMap = new Map();
+  let modelsList = [];
+
+  function norm(s) { return String(s || "").replace(/\s+/g, " ").trim().toLowerCase(); }
+
+  function resolveQuota(text) {
+    const t = norm(text);
+    for (const [k, v] of modelsMap.entries()) {
+      if (k && t.includes(k)) return v;
+    }
+    if (t.includes("محلي") || t.includes("local") || t.includes("مفتوح المصدر")) return "Unlimited (Local)";
+    if (t.includes("شهري") || t.includes("month")) return "~30K/day (monthly)";
+    if (t.includes("تجريب") || t.includes("trial") || t.includes("1 توكن")) return "1K-10K/day (trial)";
+    return "100K-1M/day (est.)";
+  }
+
+  function applyLocale(lang) {
+    const isAr = lang === "ar";
+    document.documentElement.lang = isAr ? "ar" : "en";
+    document.documentElement.dir = isAr ? "rtl" : "ltr";
+    const meta = LABELS[isAr ? "ar" : "en"];
+    const h1 = document.querySelector("h1");
+    if (h1) h1.textContent = meta.title;
+    const th = document.querySelector('table thead th[data-col="daily-tokens"]');
+    if (th) th.textContent = meta.col;
+    const st = document.getElementById("quota-status");
+    if (st && modelsList.length) st.textContent = `${meta.status} (${modelsList.length})`;
+  }
+
+  function renderTokensColumn() {
+    const table = document.querySelector("table");
+    if (!table) return;
+    const lang = localStorage.getItem("site_lang") || "en";
+    const colLabel = (LABELS[lang] || LABELS.en).col;
+
+    const head = table.querySelector("thead tr");
+    if (head && !head.querySelector('th[data-col="daily-tokens"]')) {
+      const th = document.createElement("th");
+      th.setAttribute("data-col", "daily-tokens");
+      th.textContent = colLabel;
+      head.appendChild(th);
+    }
+
+    table.querySelectorAll("tbody tr").forEach(tr => {
+      let td = tr.querySelector('td[data-col="daily-tokens"]');
+      if (!td) {
+        td = document.createElement("td");
+        td.setAttribute("data-col", "daily-tokens");
+        tr.appendChild(td);
+      }
+      td.textContent = resolveQuota(tr.textContent);
+    });
+  }
+
+  window.googleTranslateElementInit = function () {
+    new google.translate.TranslateElement({ pageLanguage: "en", autoDisplay: false }, "google_translate_element");
+  };
+
+  window.switchLang = function (lang) {
+    const box = document.getElementById("google_translate_element");
+    if (lang === "all") { if (box) box.style.display = "inline-block"; return; }
+    if (box) box.style.display = "none";
+    localStorage.setItem("site_lang", lang);
+    applyLocale(lang);
+    renderTokensColumn();
+    const cookieVal = lang === "en" ? "" : `/en/${lang}`;
+    document.cookie = cookieVal
+      ? `googtrans=${cookieVal}; path=/;`
+      : "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+    const sel = document.querySelector(".goog-te-combo");
+    if (sel) { sel.value = lang === "en" ? "" : lang; sel.dispatchEvent(new Event("change")); }
+  };
+
+  async function boot() {
+    try {
+      const r = await fetch("./models.json?t=" + Date.now());
+      if (r.ok) {
+        const j = await r.json();
+        modelsList = Array.isArray(j) ? j : (j.models || []);
+        modelsList.forEach(m => {
+          if (m && m.name && m.free_daily_tokens) modelsMap.set(norm(m.name), m.free_daily_tokens);
+        });
+      }
+    } catch (_) {}
+
+    const saved = localStorage.getItem("site_lang") || "en";
+    const picker = document.getElementById("langSelect");
+    if (picker) picker.value = saved;
+
+    renderTokensColumn();
+    applyLocale(saved);
+
+    const host = document.querySelector("table") || document.body;
+    const obs = new MutationObserver(() => {
+      obs.disconnect();
+      renderTokensColumn();
+      obs.observe(host, { childList: true, subtree: true });
+    });
+    obs.observe(host, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>.goog-te-banner-frame.skiptranslate,.skiptranslate iframe{display:none!important;}body{top:0!important;}</style>
 </body>
 </html>
+
+
+
