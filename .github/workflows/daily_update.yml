@@ -1,0 +1,32 @@
+name: Daily AI Index Update
+
+on:
+  schedule:
+    # يعمل يومياً الساعة 00:00 بتوقيت UTC (02:00 صباحاً بتوقيت القاهرة)
+    - cron: '0 0 * * *'
+  workflow_dispatch: # يسمح بالتشغيل اليدوي في أي وقت من GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run daily update script
+        run: python update_models.py
+
+      - name: Commit and push changes if updated
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add models.json
+          git diff --staged --quiet || (git commit -m "chore: daily update of AI Index models" && git push)

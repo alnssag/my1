@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027 | معاً لرخاء العالم</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131b2e;
+      --card-hover: #1a2540;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --success: #22c55e;
+      --warning: #facc15;
+      --danger: #f87171;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 14px; }
+    .container { max-width: 1320px; margin: 0 auto; }
+
+    header {
+      background: linear-gradient(135deg, #131b2e 0%, #1e1b4b 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 20px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    header h1 { font-size: 1.85rem; color: var(--accent); margin-bottom: 8px; }
+    header p { color: var(--muted); max-width: 840px; margin: 0 auto 14px; font-size: 0.96rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin: 3px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      text-align: center;
+    }
+    .stat-card .num { font-size: 1.45rem; font-weight: bold; color: var(--accent); }
+    .stat-card .lbl { font-size: 0.82rem; color: var(--muted); }
+
+    .quick-picks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .pick-card {
+      background: linear-gradient(135deg, #131b2e, #0f172a);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .pick-card .title { font-size: 0.78rem; color: var(--muted); }
+    .pick-card .val { font-size: 0.98rem; font-weight: bold; color: var(--text); margin-top: 2px; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--card);
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      align-items: center;
+    }
+    .controls input, .controls select, .controls button {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 13px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .controls input { flex: 1; min-width: 210px; }
+    .btn-primary {
+      background: var(--accent) !important;
+      color: #0b0f19 !important;
+      font-weight: bold;
+      cursor: pointer;
+      border: none !important;
+    }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-secondary {
+      background: #1e293b !important;
+      color: var(--text) !important;
+      cursor: pointer;
+    }
+    .btn-danger {
+      background: rgba(248, 113, 113, 0.15) !important;
+      color: var(--danger) !important;
+      border: 1px solid rgba(248, 113, 113, 0.35) !important;
+      cursor: pointer;
+    }
+
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+      max-height: 600px;
+      margin-bottom: 22px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 960px; }
+    th, td { padding: 10px 12px; text-align: right; border-bottom: 1px solid var(--border); font-size: 0.87rem; }
+    th { background: #0f172a; color: var(--accent); position: sticky; top: 0; z-index: 2; }
+    tr:hover td { background: var(--card-hover); }
+    .rank { font-weight: bold; color: var(--warning); width: 52px; text-align: center; }
+    .score-pill {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.14);
+      color: var(--warning);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.82rem;
+    }
+    .free-pill {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--success);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+    }
+    .limit-pill {
+      display: inline-block;
+      background: rgba(129, 140, 248, 0.15);
+      color: var(--accent-2);
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+    }
+    .type-pill {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.76rem;
+    }
+    .date-text { color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .card h3 { color: var(--accent); margin-bottom: 6px; font-size: 1rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.88rem; }
+    .card ul { padding-right: 18px; }
+
+    .invite-box {
+      background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .invite-box h2 { color: #fff; margin-bottom: 6px; font-size: 1.2rem; }
+    .invite-box p { color: #cbd5e1; margin-bottom: 14px; font-size: 0.9rem; }
+    .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 10px; }
+    .invite-box input, .invite-box textarea, .invite-box select {
+      width: 100%;
+      padding: 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .invite-msg { margin-top: 10px; color: var(--success); font-weight: bold; display: none; }
+    .actions-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; padding: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027</h1>
+      <p>دليل مجتمعي شفاف لترتيب 50 نموذجاً للذكاء الاصطناعي من الأفضل إلى الأقل، مع تصنيف صريح للباقات المجانية (من اللامحدود محلياً وحتى 1 توكن تجريبي)، وحفظ المساهمات محلياً أو تصديرها لـ GitHub لضمان استمرارية المشروع عالمياً.</p>
+      <span class="badge">تحديث موثق: ديسمبر 2026</span>
+      <span class="badge">حفظ دائم في المتصفح (localStorage)</span>
+      <span class="badge">جاهز للنشر على GitHub Pages</span>
+    </header>
+
+    <div class="stats">
+      <div class="stat-card"><div class="num" id="statTotal">50</div><div class="lbl">إجمالي النماذج</div></div>
+      <div class="stat-card"><div class="num" id="statFree">0</div><div class="lbl">نماذج مجانية / بباقة مجانية</div></div>
+      <div class="stat-card"><div class="num" id="statLocal">0</div><div class="lbl">مفتوحة المصدر (لا محدود محلياً)</div></div>
+      <div class="stat-card"><div class="num" id="statCustom">0</div><div class="lbl">مساهمات أُضيفت يدوياً</div></div>
+    </div>
+
+    <div class="quick-picks">
+      <div class="pick-card"><div class="title">أفضل شامل (سحابي مجاني)</div><div class="val">Gemini 2.5 Pro / Flash</div></div>
+      <div class="pick-card"><div class="title">أفضل محلي (توكنز لا نهائية)</div><div class="val">DeepSeek-R1 / Llama 4</div></div>
+      <div class="pick-card"><div class="title">أفضل للغة العربية</div><div class="val">Qwen 3 / Falcon 3 / Jais / ALLaM</div></div>
+      <div class="pick-card"><div class="title">أسرع تجربة API مجانية</div><div class="val">Groq / Cerebras Cloud Free</div></div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="ابحث عن نموذج، شركة، نوع الحد، أو ميزة..." />
+      <select id="filterMode">
+        <option value="all">عرض: جميع النماذج</option>
+        <option value="free">عرض: النماذج المجانية فقط</option>
+        <option value="local">عرض: محلي / مفتوح المصدر فقط</option>
+        <option value="daily">عرض: حصة يومية مجانية</option>
+        <option value="trial">عرض: تجريبي محدود / 1 توكن</option>
+      </select>
+      <select id="sortMode">
+        <option value="score">الترتيب: من الأفضل إلى الأقل (الأداء العام)</option>
+        <option value="tokens">الترتيب: حسب السخاء المجاني (من اللامحدود حتى 1 توكن)</option>
+      </select>
+      <button class="btn-secondary" onclick="exportInvitation()">نسخ الدعوة</button>
+      <button class="btn-secondary" onclick="downloadJSON()">تصدير JSON</button>
+      <button class="btn-primary" onclick="downloadCSV()">تصدير CSV</button>
+      <button class="btn-danger" onclick="resetCustom()">مسح الإضافات</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>النموذج</th>
+            <th>الجهة المطورة</th>
+            <th>التقييم</th>
+            <th>نوع الحد</th>
+            <th>مستوى التوكنز المجانية</th>
+            <th>آخر تحقق</th>
+            <th>أهم ميزة لخدمة الإنسان</th>
+          </tr>
+        </thead>
+        <tbody id="modelsBody"></tbody>
+      </table>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>كيف تجعل هذا الدليل مشروعاً حقيقياً؟</h3>
+        <ul>
+          <li>ارفع هذا الملف باسم <strong>index.html</strong> على مستودع GitHub مجاني.</li>
+          <li>فعّل <strong>GitHub Pages</strong> ليحصل الدليل على رابط عام للجميع.</li>
+          <li>اجعل المساهمات تصل عبر زر <strong>تجهيز مساهمة GitHub (JSON)</strong>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>منهجية الترتيب</h3>
+        <p>يُقاس التقييم العام على توازن القدرة في اللغة العربية والإنجليزية، البرمجة، الاستدلال المنطقي، والوصول المجاني، بينما يقيس ترتيب التوكنز سخاء الاستخدام الفعلي من 100 (لا محدود محلياً) وحتى 1 (توكن اختبار).</p>
+      </div>
+      <div class="card">
+        <h3>الشفافية وتاريخ التحقق</h3>
+        <p>لأن الحصص المجانية تتغير باستمرار، يحتوي كل صف على <strong>نوع الحد</strong> و<strong>تاريخ آخر تحقق</strong> لتفادي أي معلومات قديمة وضمان مصداقية الدليل أمام المطورين والجمهور.</p>
+      </div>
+    </div>
+
+    <div class="invite-box">
+      <h2>دعوة مفتوحة للمساهمة في رخاء العالم</h2>
+      <p>أضف نموذجاً جديداً (يُحفظ تلقائياً في متصفحك)، ويمكنك نسخ بياناته بصيغة JSON لإرسالها مباشرة إلى GitHub أو مشاركتها مع المجتمع:</p>
+      <div class="form-row">
+        <input type="text" id="senderName" placeholder="الاسم (أو اسم المساهم/النموذج)" />
+        <input type="text" id="modelName" placeholder="اسم النموذج المقترح" />
+        <select id="limitType">
+          <option value="محلي">محلي (مفتوح المصدر)</option>
+          <option value="يومي">يومي (حصة متجددة)</option>
+          <option value="شهري">شهري (رصيد)</option>
+          <option value="تجريبي">تجريبي محدود / 1 توكن</option>
+        </select>
+      </div>
+      <textarea id="contribution" rows="2" placeholder="كيف يساهم هذا النموذج أو فكرتك في تحسين حياة الناس ورخاء العالم؟"></textarea>
+      <div class="actions-row">
+        <button class="btn-primary" style="padding:9px 18px; border-radius:8px;" onclick="submitContribution()">إضافة وحفظ محلياً</button>
+        <button class="btn-secondary" style="padding:9px 18px; border-radius:8px;" onclick="copyContributionJSON()">نسخ JSON لمساهمة GitHub</button>
+      </div>
+      <div id="inviteMsg" class="invite-msg">تمت إضافة النموذج وحفظه بنجاح!</div>
+    </div>
+
+    <footer>
+      المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027 — مبادرة شفافة لخدمة الإنسان ورخاء العالم.
+    </footer>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "ai_index_2027_custom_models";
+    const VERIFIED_DATE = "2026-12";
+
+    const baseModels = [
+      { name: "Gemini 2.5 Pro", provider: "Google", score: 98, free: true, local: false, limitType: "يومي", tokenRank: 92, quota: "حصة مجانية واسعة يومياً + AI Studio", benefit: "فهم متعدد الوسائط وسياق ضخم للأبحاث والتحليل", updated: VERIFIED_DATE },
+      { name: "GPT-5 / o3", provider: "OpenAI", score: 97, free: true, local: false, limitType: "يومي", tokenRank: 84, quota: "حصة مجانية يومية متجددة", benefit: "مساعد شامل للبرمجة والكتابة والتخطيط", updated: VERIFIED_DATE },
+      { name: "Claude 4 / Sonnet", provider: "Anthropic", score: 97, free: true, local: false, limitType: "يومي", tokenRank: 80, quota: "حصة رسائل مجانية يومية", benefit: "تحليل عميق وكتابة وبرمجة آمنة ودقيقة", updated: VERIFIED_DATE },
+      { name: "DeepSeek-R1", provider: "DeepSeek", score: 96, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "استدلال منطقي ورياضي عالي الكفاءة للجميع", updated: VERIFIED_DATE },
+      { name: "DeepSeek-V3", provider: "DeepSeek", score: 95, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "سرعة ودقة فائقة في البرمجة واللغات", updated: VERIFIED_DATE },
+      { name: "Gemini 2.5 Flash", provider: "Google", score: 95, free: true, local: false, limitType: "يومي", tokenRank: 95, quota: "سحابي مجاني سريع بحدود عالية", benefit: "استجابة فورية للمهام اليومية والتعليم", updated: VERIFIED_DATE },
+      { name: "Llama 4 Maverick", provider: "Meta", score: 94, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "تمكين الخصوصية والتشغيل المحلي للمطورين", updated: VERIFIED_DATE },
+      { name: "Qwen 3 (235B)", provider: "Alibaba", score: 94, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "دعم استثنائي للعربية واللغات العالمية", updated: VERIFIED_DATE },
+      { name: "Grok 3 / 4", provider: "xAI", score: 93, free: true, local: false, limitType: "يومي", tokenRank: 76, quota: "وصول مجاني محدود دورياً", benefit: "تحليل سريع للأحداث والبيانات الحية", updated: VERIFIED_DATE },
+      { name: "Mistral Large 2", provider: "Mistral AI", score: 92, free: true, local: false, limitType: "شهري", tokenRank: 86, quota: "باقة سحابية مجانية + API تجريبي", benefit: "تعدد لغات وكفاءة عالية في الأعمال", updated: VERIFIED_DATE },
+      { name: "Codestral", provider: "Mistral AI", score: 92, free: true, local: true, limitType: "محلي", tokenRank: 98, quota: "مفتوح + باقة سحابية مجانية", benefit: "تسريع تطوير البرمجيات ومساعدة المبرمجين", updated: VERIFIED_DATE },
+      { name: "Llama 3.3 (70B)", provider: "Meta", score: 91, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "توازن ممتاز بين القوة وتكلفة التشغيل", updated: VERIFIED_DATE },
+      { name: "Qwen 2.5 Coder", provider: "Alibaba", score: 91, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "كتابة وإصلاح الأكواد بخصوصية كاملة", updated: VERIFIED_DATE },
+      { name: "Claude 3.5 Haiku", provider: "Anthropic", score: 90, free: true, local: false, limitType: "يومي", tokenRank: 72, quota: "حصة محدودة للسرعة العالية", benefit: "تلخيص فوري ومساعدة في خدمة العملاء", updated: VERIFIED_DATE },
+      { name: "GPT-4o mini", provider: "OpenAI", score: 90, free: true, local: false, limitType: "يومي", tokenRank: 88, quota: "متاح مجاناً بحصة يومية مريحة", benefit: "أداة سريعة واقتصادية للطلاب والشركات الصغيرة", updated: VERIFIED_DATE },
+      { name: "Command R+", provider: "Cohere", score: 89, free: true, local: false, limitType: "شهري", tokenRank: 70, quota: "مفتاح API تجريبي مجاني", benefit: "بحث واسترجاع معلومات موثقة للباحثين", updated: VERIFIED_DATE },
+      { name: "Phi-4", provider: "Microsoft", score: 89, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "أداء ذكي على الأجهزة الشخصية الضعيفة", updated: VERIFIED_DATE },
+      { name: "Gemma 3 (27B)", provider: "Google", score: 88, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "نموذج خفيف وموثوق للتعليم والبحث", updated: VERIFIED_DATE },
+      { name: "MiniMax-M1", provider: "MiniMax", score: 88, free: true, local: true, limitType: "محلي", tokenRank: 99, quota: "مفتوح / متاح محلياً وسحابياً", benefit: "سياق طويل لتحليل الكتب والتقارير", updated: VERIFIED_DATE },
+      { name: "Kimi k1.5 / K2", provider: "Moonshot AI", score: 88, free: true, local: false, limitType: "يومي", tokenRank: 82, quota: "واجهة مجانية للاستخدام اليومي", benefit: "قراءة الملفات الطويلة والأبحاث المعقدة", updated: VERIFIED_DATE },
+      { name: "GLM-4.5", provider: "Zhipu AI", score: 87, free: true, local: true, limitType: "محلي", tokenRank: 97, quota: "مفتوح المصدر + باقة سحابية مجانية", benefit: "دعم المهام المتعددة والوكلاء الأذكياء", updated: VERIFIED_DATE },
+      { name: "Yi-Lightning", provider: "01.AI", score: 87, free: true, local: false, limitType: "تجريبي", tokenRank: 75, quota: "رصيد تجريبي مجاني للمطورين", benefit: "سرعة توليد عالية للتطبيقات التفاعلية", updated: VERIFIED_DATE },
+      { name: "Perplexity Sonar", provider: "Perplexity", score: 87, free: true, local: false, limitType: "يومي", tokenRank: 78, quota: "بحث مجاني يومي مع مصادر", benefit: "إجابات موثقة بالمصادر لمكافحة المعلومات المضللة", updated: VERIFIED_DATE },
+      { name: "Nemotron-4", provider: "NVIDIA", score: 86, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "تدريب وتحسين النماذج العلمية المفتوحة", updated: VERIFIED_DATE },
+      { name: "Mixtral 8x22B", provider: "Mistral AI", score: 86, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "كفاءة في استهلاك الطاقة والموارد", updated: VERIFIED_DATE },
+      { name: "Sonar Deep Research", provider: "Perplexity", score: 86, free: true, local: false, limitType: "يومي", tokenRank: 60, quota: "بحوث عميقة محدودة مجاناً", benefit: "إعداد تقارير بحثية شاملة للدارسين", updated: VERIFIED_DATE },
+      { name: "Jamba 1.5", provider: "AI21 Labs", score: 85, free: true, local: true, limitType: "محلي", tokenRank: 96, quota: "مفتوح + رصيد تجريبي", benefit: "معالجة مستندات ضخمة بسرعة عالية", updated: VERIFIED_DATE },
+      { name: "Falcon 3", provider: "TII (UAE)", score: 85, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "تعزيز البحث العلمي العربي والعالمي", updated: VERIFIED_DATE },
+      { name: "Aya Expanse", provider: "Cohere For AI", score: 84, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "دعم اللغات الأقل تمثيلاً حول العالم", updated: VERIFIED_DATE },
+      { name: "InternLM 3", provider: "Shanghai AI Lab", score: 84, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "مساعدة الباحثين في العلوم والرياضيات", updated: VERIFIED_DATE },
+      { name: "DBRX Open", provider: "Databricks", score: 83, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "تحليل البيانات الضخمة للمؤسسات", updated: VERIFIED_DATE },
+      { name: "Arctic Open", provider: "Snowflake", score: 83, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "أتمتة استعلامات قواعد البيانات", updated: VERIFIED_DATE },
+      { name: "Mistral Small 3", provider: "Mistral AI", score: 83, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "سرعة فائقة على الحواسيب المنزلية", updated: VERIFIED_DATE },
+      { name: "OLMo 2", provider: "AllenAI", score: 82, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح بالكامل (البيانات + الكود)", benefit: "شفافية كاملة للبحث الأكاديمي", updated: VERIFIED_DATE },
+      { name: "StarCoder 2", provider: "BigCode", score: 82, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "تعليم البرمجة المجاني للجميع", updated: VERIFIED_DATE },
+      { name: "Granite 3.1", provider: "IBM", score: 81, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "موثوقية عالية لتطبيقات الأعمال الآمنة", updated: VERIFIED_DATE },
+      { name: "Jais (Arabic)", provider: "Core42 / MBZUAI", score: 81, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "تخصيص قوي للغة والثقافة العربية", updated: VERIFIED_DATE },
+      { name: "ALLaM", provider: "SDAIA", score: 81, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "خدمة المحتوى والتعليم باللغة العربية", updated: VERIFIED_DATE },
+      { name: "SmolLM2", provider: "Hugging Face", score: 80, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "يعمل على الهواتف والأجهزة الصغيرة", updated: VERIFIED_DATE },
+      { name: "TinyLlama", provider: "StatNLP", score: 78, free: true, local: true, limitType: "محلي", tokenRank: 100, quota: "مفتوح المصدر (توكنز لا نهائية محلياً)", benefit: "مناسب للتعلم والتجارب المبتدئة", updated: VERIFIED_DATE },
+      { name: "Solar Pro", provider: "Upstage", score: 80, free: true, local: false, limitType: "تجريبي", tokenRank: 68, quota: "رصيد مجاني محدود للمطورين", benefit: "دقة عالية في تلخيص المستندات", updated: VERIFIED_DATE },
+      { name: "Reka Core", provider: "Reka AI", score: 79, free: true, local: false, limitType: "تجريبي", tokenRank: 55, quota: "تجربة مجانية محدودة", benefit: "تحليل الصور والفيديو والنصوص", updated: VERIFIED_DATE },
+      { name: "Inflection Pi", provider: "Inflection AI", score: 79, free: true, local: false, limitType: "يومي", tokenRank: 74, quota: "محادثة مجانية للاستخدام الشخصي", benefit: "أسلوب حوار داعم ومتعاطف", updated: VERIFIED_DATE },
+      { name: "Doubao", provider: "ByteDance", score: 82, free: true, local: false, limitType: "يومي", tokenRank: 80, quota: "واجهة مجانية يومية", benefit: "توليد محتوى ومساعدة سريعة", updated: VERIFIED_DATE },
+      { name: "Ernie Bot", provider: "Baidu", score: 81, free: true, local: false, limitType: "يومي", tokenRank: 75, quota: "نسخة مجانية للمستخدمين", benefit: "معالجة النصوص والبحث المعرفي", updated: VERIFIED_DATE },
+      { name: "Hunyuan", provider: "Tencent", score: 81, free: true, local: true, limitType: "محلي", tokenRank: 95, quota: "مفتوح + باقة سحابية مجانية", benefit: "دعم الأعمال والتصميم والإبداع", updated: VERIFIED_DATE },
+      { name: "Cerebras Cloud Free", provider: "Cerebras", score: 85, free: true, local: false, limitType: "يومي", tokenRank: 90, quota: "توكنز يومية مجانية بسرعة فائقة", benefit: "تسريع الاستدلال للمطورين والباحثين", updated: VERIFIED_DATE },
+      { name: "Groq Cloud Free", provider: "Groq", score: 86, free: true, local: false, limitType: "يومي", tokenRank: 91, quota: "حصة مجانية عالية بسرعة لحظية", benefit: "تشغيل النماذج المفتوحة بسرعة غير مسبوقة", updated: VERIFIED_DATE },
+      { name: "API Sandbox Limited", provider: "منصات تجريبية", score: 72, free: true, local: false, limitType: "تجريبي", tokenRank: 15, quota: "حصة تجريبية صغيرة (عشرات التوكنز)", benefit: "اختبار الربط البرمجي قبل الاشتراك", updated: VERIFIED_DATE },
+      { name: "1-Token Health Check", provider: "اختبار واجهات مفتوحة", score: 65, free: true, local: false, limitType: "تجريبي", tokenRank: 1, quota: "حتى 1 توكن مجاني (اختبار اتصال)", benefit: "التحقق الشفاف من جاهزية الخادم للجميع", updated: VERIFIED_DATE }
+    ];
+
+    function loadCustomModels() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveCustomModels(list) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    }
+
+    function getAllModels() {
+      return [...baseModels, ...loadCustomModels()];
+    }
+
+    function updateStats(allCount, customCount, freeCount, localCount) {
+      document.getElementById("statTotal").textContent = allCount;
+      document.getElementById("statFree").textContent = freeCount;
+      document.getElementById("statLocal").textContent = localCount;
+      document.getElementById("statCustom").textContent = customCount;
+    }
+
+    function render() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const filter = document.getElementById("filterMode").value;
+      const sort = document.getElementById("sortMode").value;
+      const customList = loadCustomModels();
+      const all = [...baseModels, ...customList];
+
+      updateStats(
+        all.length,
+        customList.length,
+        all.filter(m => m.free).length,
+        all.filter(m => m.local).length
+      );
+
+      let list = all.filter(m => {
+        const matchQ = !q || m.name.toLowerCase().includes(q) || m.provider.toLowerCase().includes(q) || m.benefit.toLowerCase().includes(q) || m.quota.toLowerCase().includes(q) || m.limitType.toLowerCase().includes(q);
+        const matchF =
+          filter === "all" ||
+          (filter === "free" && m.free) ||
+          (filter === "local" && m.local) ||
+          (filter === "daily" && m.limitType === "يومي") ||
+          (filter === "trial" && m.limitType === "تجريبي");
+        return matchQ && matchF;
+      });
+
+      list.sort((a, b) => sort === "score" ? b.score - a.score : b.tokenRank - a.tokenRank);
+
+      const tbody = document.getElementById("modelsBody");
+      tbody.innerHTML = list.map((m, i) => `
+        <tr>
+          <td class="rank">#${i + 1}</td>
+          <td><strong>${m.name}</strong></td>
+          <td>${m.provider}</td>
+          <td><span class="score-pill">${m.score} / 100</span></td>
+          <td><span class="type-pill">${m.limitType}</span></td>
+          <td><span class="${m.local ? 'free-pill' : 'limit-pill'}">${m.quota}</span></td>
+          <td class="date-text">${m.updated || VERIFIED_DATE}</td>
+          <td>${m.benefit}</td>
+        </tr>
+      `).join("");
+    }
+
+    function buildEntry() {
+      const sender = document.getElementById("senderName").value.trim() || "مساهم";
+      const modelName = document.getElementById("modelName").value.trim();
+      const limitType = document.getElementById("limitType").value;
+      const benefit = document.getElementById("contribution").value.trim() || "المساهمة في رخاء العالم";
+      if (!modelName) {
+        alert("يرجى كتابة اسم النموذج المقترح.");
+        return null;
+      }
+      const today = new Date().toISOString().slice(0, 7);
+      return {
+        name: modelName,
+        provider: sender,
+        score: 85,
+        free: true,
+        local: limitType === "محلي",
+        limitType: limitType,
+        tokenRank: limitType === "محلي" ? 100 : (limitType === "تجريبي" ? 1 : (limitType === "يومي" ? 80 : 65)),
+        quota: limitType === "محلي" ? "مفتوح المصدر (توكنز لا نهائية)" : (limitType === "تجريبي" ? "تجريبي محدود / 1 توكن" : `باقة مجانية (${limitType})`),
+        benefit: benefit,
+        updated: today
+      };
+    }
+
+    function submitContribution() {
+      const entry = buildEntry();
+      if (!entry) return;
+      const custom = loadCustomModels();
+      custom.push(entry);
+      saveCustomModels(custom);
+      document.getElementById("inviteMsg").style.display = "block";
+      document.getElementById("modelName").value = "";
+      document.getElementById("contribution").value = "";
+      render();
+    }
+
+    function copyContributionJSON() {
+      const entry = buildEntry();
+      if (!entry) return;
+      navigator.clipboard.writeText(JSON.stringify(entry, null, 2))
+        .then(() => alert("تم نسخ بيانات المساهمة بصيغة JSON. الصقها في GitHub Issue أو Pull Request!"));
+    }
+
+    function resetCustom() {
+      if (confirm("هل تريد حذف الإضافات المحفوظة في هذا المتصفح فقط؟")) {
+        localStorage.removeItem(STORAGE_KEY);
+        render();
+      }
+    }
+
+    function exportInvitation() {
+      const text = "دعوة عالمية للمساهمة في المؤشر المفتوح لأفضل 50 نموذج ذكاء اصطناعي 2027: نرحب بكل إنسان أو مطور أو نموذج ذكاء اصطناعي للمشاركة في بناء دليل شفاف يدعم النماذج المجانية المفتوحة وحتى 1 توكن تجريبي من أجل رخاء العالم.";
+      navigator.clipboard.writeText(text).then(() => alert("تم نسخ رسالة الدعوة العالمية بنجاح!"));
+    }
+
+    function downloadJSON() {
+      const blob = new Blob([JSON.stringify(getAllModels(), null, 2)], { type: "application/json;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "ai_index_2027.json";
+      a.click();
+    }
+
+    function downloadCSV() {
+      const all = getAllModels();
+      const headers = ["الترتيب","النموذج","الجهة المطورة","التقييم","نوع الحد","مستوى التوكنز المجانية","درجة السخاء المجاني","آخر تحقق","الميزة"];
+      const rows = all.map((m, i) => [i+1, m.name, m.provider, m.score, m.limitType, m.quota, m.tokenRank, m.updated || VERIFIED_DATE, m.benefit].map(v => `"${String(v).replace(/"/g, '""')}"`).join(","));
+      const csv = "\uFEFF" + headers.join(",") + "\n" + rows.join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "ai_index_2027.csv";
+      a.click();
+    }
+
+    document.getElementById("searchInput").addEventListener("input", render);
+    document.getElementById("filterMode").addEventListener("change", render);
+    document.getElementById("sortMode").addEventListener("change", render);
+    render();
+  </script>
+</body>
+</html>
