@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T23:50:15.214525+00:00",
+  "updated_at_utc": "2026-12-26T05:19:25.699858+00:00",
   "models": [
     {
       "name": "Gemini 2.5 Pro",
@@ -13,7 +13,7 @@
       "benefit": "فهم متعدد الوسائط وسياق ضخم للأبحاث والتحليل",
       "updated": "2026-12-25",
       "free_daily_tokens": "1M tokens/day (AI Studio free tier)",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "GPT-5 / o3",
@@ -27,7 +27,7 @@
       "benefit": "مساعد شامل للبرمجة والكتابة والتخطيط",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Claude 4 / Sonnet",
@@ -41,7 +41,7 @@
       "benefit": "تحليل عميق وكتابة وبرمجة آمنة ودقيقة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "DeepSeek-R1",
@@ -55,7 +55,7 @@
       "benefit": "استدلال منطقي ورياضي عالي الكفاءة للجميع",
       "updated": "2026-12-25",
       "free_daily_tokens": "Unlimited (Local)",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "DeepSeek-V3",
@@ -69,7 +69,7 @@
       "benefit": "سرعة ودقة فائقة في البرمجة واللغات",
       "updated": "2026-12-25",
       "free_daily_tokens": "Unlimited (Local)",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Gemini 2.5 Flash",
@@ -83,7 +83,7 @@
       "benefit": "استجابة فورية للمهام اليومية والتعليم",
       "updated": "2026-12-25",
       "free_daily_tokens": "1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Llama 4 Maverick",
@@ -97,7 +97,7 @@
       "benefit": "تمكين الخصوصية والتشغيل المحلي للمطورين",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Qwen 3 (235B)",
@@ -111,7 +111,7 @@
       "benefit": "دعم استثنائي للعربية واللغات العالمية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Grok 3 / 4",
@@ -125,7 +125,7 @@
       "benefit": "تحليل سريع للأحداث والبيانات الحية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Codestral",
@@ -139,7 +139,7 @@
       "benefit": "تسريع تطوير البرمجيات ومساعدة المبرمجين",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Mistral Large 2",
@@ -153,7 +153,7 @@
       "benefit": "تعدد لغات وكفاءة عالية في الأعمال",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Llama 3.3 (70B)",
@@ -167,7 +167,7 @@
       "benefit": "توازن ممتاز بين القوة وتكلفة التشغيل",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Qwen 2.5 Coder",
@@ -181,7 +181,7 @@
       "benefit": "كتابة وإصلاح الأكواد بخصوصية كاملة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "GPT-4o mini",
@@ -195,7 +195,7 @@
       "benefit": "أداة سريعة واقتصادية للطلاب والشركات الصغيرة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Claude 3.5 Haiku",
@@ -209,7 +209,7 @@
       "benefit": "تلخيص فوري ومساعدة في خدمة العملاء",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Phi-4",
@@ -223,7 +223,7 @@
       "benefit": "أداء ذكي على الأجهزة الشخصية الضعيفة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Command R+",
@@ -237,7 +237,7 @@
       "benefit": "بحث واسترجاع معلومات موثقة للباحثين",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Gemma 3 (27B)",
@@ -251,7 +251,7 @@
       "benefit": "نموذج خفيف وموثوق للتعليم والبحث",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "MiniMax-M1",
@@ -265,7 +265,7 @@
       "benefit": "سياق طويل لتحليل الكتب والتقارير",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Kimi k1.5 / K2",
@@ -279,7 +279,7 @@
       "benefit": "قراءة الملفات الطويلة والأبحاث المعقدة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "GLM-4.5",
@@ -293,7 +293,7 @@
       "benefit": "دعم المهام المتعددة والوكلاء الأذكياء",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Perplexity Sonar",
@@ -307,7 +307,7 @@
       "benefit": "إجابات موثقة بالمصادر لمكافحة المعلومات المضللة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Yi-Lightning",
@@ -321,7 +321,7 @@
       "benefit": "سرعة توليد عالية للتطبيقات التفاعلية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Nemotron-4",
@@ -335,7 +335,7 @@
       "benefit": "تدريب وتحسين النماذج العلمية المفتوحة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Mixtral 8x22B",
@@ -349,7 +349,7 @@
       "benefit": "كفاءة في استهلاك الطاقة والموارد",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Groq Cloud Free",
@@ -363,7 +363,7 @@
       "benefit": "تشغيل النماذج المفتوحة بسرعة غير مسبوقة",
       "updated": "2026-12-25",
       "free_daily_tokens": "14.4K req / ~500K tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Sonar Deep Research",
@@ -377,7 +377,7 @@
       "benefit": "إعداد تقارير بحثية شاملة للدارسين",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Falcon 3",
@@ -391,7 +391,7 @@
       "benefit": "تعزيز البحث العلمي العربي والعالمي",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Jamba 1.5",
@@ -405,7 +405,7 @@
       "benefit": "معالجة مستندات ضخمة بسرعة عالية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Cerebras Cloud Free",
@@ -419,7 +419,7 @@
       "benefit": "تسريع الاستدلال للمطورين والباحثين",
       "updated": "2026-12-25",
       "free_daily_tokens": "Daily free tokens (high speed)",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Aya Expanse",
@@ -433,7 +433,7 @@
       "benefit": "دعم اللغات الأقل تمثيلاً حول العالم",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "InternLM 3",
@@ -447,7 +447,7 @@
       "benefit": "مساعدة الباحثين في العلوم والرياضيات",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "DBRX Open",
@@ -461,7 +461,7 @@
       "benefit": "تحليل البيانات الضخمة للمؤسسات",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Arctic Open",
@@ -475,7 +475,7 @@
       "benefit": "أتمتة استعلامات قواعد البيانات",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Mistral Small 3",
@@ -489,7 +489,7 @@
       "benefit": "سرعة فائقة على الحواسيب المنزلية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "OLMo 2",
@@ -503,7 +503,7 @@
       "benefit": "شفافية كاملة للبحث الأكاديمي",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "StarCoder 2",
@@ -517,7 +517,7 @@
       "benefit": "تعليم البرمجة المجاني للجميع",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Doubao",
@@ -531,7 +531,7 @@
       "benefit": "توليد محتوى ومساعدة سريعة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Granite 3.1",
@@ -545,7 +545,7 @@
       "benefit": "موثوقية عالية لتطبيقات الأعمال الآمنة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Jais (Arabic)",
@@ -559,7 +559,7 @@
       "benefit": "تخصيص قوي للغة والثقافة العربية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "ALLaM",
@@ -573,7 +573,7 @@
       "benefit": "خدمة المحتوى والتعليم باللغة العربية",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Hunyuan",
@@ -587,7 +587,7 @@
       "benefit": "دعم الأعمال والتصميم والإبداع",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Ernie Bot",
@@ -601,7 +601,7 @@
       "benefit": "معالجة النصوص والبحث المعرفي",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "SmolLM2",
@@ -615,7 +615,7 @@
       "benefit": "يعمل على الهواتف والأجهزة الصغيرة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Solar Pro",
@@ -629,7 +629,7 @@
       "benefit": "دقة عالية في تلخيص المستندات",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Inflection Pi",
@@ -643,7 +643,7 @@
       "benefit": "أسلوب حوار داعم ومتعاطف",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "Reka Core",
@@ -657,7 +657,7 @@
       "benefit": "تحليل الصور والفيديو والنصوص",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "TinyLlama",
@@ -671,7 +671,7 @@
       "benefit": "مناسب للتعلم والتجارب المبتدئة",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "API Sandbox Limited",
@@ -685,7 +685,7 @@
       "benefit": "اختبار الربط البرمجي قبل الاشتراك",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "name": "1-Token Health Check",
@@ -699,7 +699,7 @@
       "benefit": "التحقق الشفاف من جاهزية الخادم للجميع",
       "updated": "2026-12-25",
       "free_daily_tokens": "100K - 1M tokens/day",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     }
   ],
   "total_models": 50,
